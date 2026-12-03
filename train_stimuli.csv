@@ -1,0 +1,9 @@
+stim_pic_train;corr_train
+mr_stimuli/1_0.jpg;left
+mr_stimuli/1_0_R.jpg;right
+mr_stimuli/1_50.jpg;left
+mr_stimuli/1_50_R.jpg;right
+mr_stimuli/1_100.jpg;left
+mr_stimuli/1_100_R.jpg;right
+mr_stimuli/1_150.jpg;left
+mr_stimuli/1_150_R.jpg;right

@@ -1,0 +1,5 @@
+stim_flanker,corr_flanker,cond_flanker
+→ → → → →,right,congruent
+← ← ← ← ←,left,congruent
+← ← → ← ←,right,incongruent
+→ → ← → →,left,incongruent
