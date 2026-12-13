@@ -201,7 +201,7 @@ psychoJS.start({
     {'name': 'mr_stimuli/13_150_R.jpg', 'path': 'mr_stimuli/13_150_R.jpg'},
     {'name': 'flanker.csv', 'path': 'flanker.csv'},
     {'name': 'flanker.csv', 'path': 'flanker.csv'},
-    {'name': 'default.png', 'path': 'https://pavlovia.org/assets/default/default.png'},
+    {'name': 'mr_stimuli/13_150.jpg', 'path': 'mr_stimuli/13_150.jpg'},
     {'name': 'train_stimuli.csv', 'path': 'train_stimuli.csv'},
     {'name': 'main_stimuli.csv', 'path': 'main_stimuli.csv'},
     {'name': 'flanker.csv', 'path': 'flanker.csv'},
@@ -414,7 +414,7 @@ async function experimentInit() {
   train_stimuli_rotation = new visual.ImageStim({
     win : psychoJS.window,
     name : 'train_stimuli_rotation', units : undefined, 
-    image : 'default.png', mask : undefined,
+    image : 'mr_stimuli/13_150.jpg', mask : undefined,
     anchor : 'center',
     ori : 0.0, 
     pos : [0, 0], 
@@ -463,7 +463,7 @@ async function experimentInit() {
   main_stimuli_rotation = new visual.ImageStim({
     win : psychoJS.window,
     name : 'main_stimuli_rotation', units : undefined, 
-    image : 'default.png', mask : undefined,
+    image : 'mr_stimuli/13_150.jpg', mask : undefined,
     anchor : 'center',
     ori : 0.0, 
     pos : [0, 0], 
